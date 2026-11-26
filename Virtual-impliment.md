@@ -1,4 +1,4 @@
-# ****3D Design****
+# **** 7.1 3D Design****
 
 ***
 
@@ -21,11 +21,33 @@
 ***
 
 
-# 3D Sketch
+# 7.113D Sketch
 
 ***
 
 <img width="1355" height="784" alt="WhatsApp Image 2026-11-27 at 1 59 34 AM" src="https://github.com/user-attachments/assets/2f06c27d-c893-4148-9a97-abe97d24401e" />
 
+***
+
+# ****7.2 2D sketch****
+
+***
+
+<img width="1264" height="906" alt="image" src="https://github.com/user-attachments/assets/7fb60866-4ff7-434c-87bd-32df6df1e493" />
+
+***
+
+<img width="1200" height="880" alt="image" src="https://github.com/user-attachments/assets/fec03516-cbdd-4695-ba92-585bed75698a" />
+
+***
+
+# ****7.3 Circuit Design Connection****
+
+***
+
+<img width="720" height="770" alt="image" src="https://github.com/user-attachments/assets/c5cf8cec-d6ac-4401-bff3-aeaedb72e4ab" />
 
 
+
+
+***
