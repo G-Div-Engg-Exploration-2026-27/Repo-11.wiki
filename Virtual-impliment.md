@@ -1,4 +1,4 @@
-# **** 7.1 3D Design****
+# ****7.1 3D Design****
 
 ***
 
@@ -21,7 +21,7 @@
 ***
 
 
-# 7.113D Sketch
+# ****7.11 3D Sketch****
 
 ***
 
@@ -48,6 +48,13 @@
 <img width="720" height="770" alt="image" src="https://github.com/user-attachments/assets/c5cf8cec-d6ac-4401-bff3-aeaedb72e4ab" />
 
 
+
+***
+# ****7.4 Flowchart****
+
+***
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e438f6e4-e95d-47ff-8268-d78e08b6f24b" />
 
 
 ***
